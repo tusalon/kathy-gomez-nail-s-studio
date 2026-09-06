@@ -1,0 +1,22 @@
+{
+  "name": "Kathy Gómez Nail's Studio",
+  "short_name": "Kathy",
+  "description": "Uñas y belleza - Tu espacio de cuidado personal",
+  "start_url": "/kathy-gomez-nail-s-studio/",
+  "scope": "/kathy-gomez-nail-s-studio/",
+  "display": "standalone",
+  "background_color": "#ec4899",
+  "theme_color": "#ec4899",
+  "icons": [
+    {
+      "src": "/kathy-gomez-nail-s-studio/icons/icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/kathy-gomez-nail-s-studio/icons/icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
